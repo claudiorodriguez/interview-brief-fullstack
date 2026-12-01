@@ -1,0 +1,23 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "./types/**/*.d.ts",
+    "./src/client/**/*.ts",
+    "./src/client/**/*.tsx",
+    "./src/shared/**/*.ts",
+    "./src/shared/**/*.tsx"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "coverage",
+    "./src/**/*.spec.ts",
+    "./src/**/*.spec.tsx",
+    "./src/**/__tests__/**/*.ts",
+    "./src/**/__tests__/**/*.tsx"
+  ],
+  "compilerOptions": {
+    "rootDir": "./src",
+    "types": ["react", "jest", "@testing-library/jest-dom"]
+  }
+}
